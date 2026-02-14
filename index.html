@@ -6,6 +6,39 @@
     <title>alura formulario</title>
 </head>
 <body>
-    
+    <header>
+        <h1>
+          pesquisas
+        </h1>
+    </header>
+    <section>
+        <form action="" method="get">
+            <fieldset>
+               <legend>dados pessoais</legend>
+                <!-- dados pessoais -->
+                <label for="username">Nome</label>
+                <input form="text" name="username" required>
+                <br>
+                <label for="userage">idade</label>
+                <input type="number" name="userage" min="12" max="100" required>
+                <br>
+                <label for="birthdate">data de nascimento</label>
+                <input type="date" name="birthdate">
+                <br>
+         <label for="useremail">email</label>
+         <input type="email" name="useremail" required>
+         <br>
+         <label for="userphonenumber">Telefone</label>
+         <input type="tel" name="userphonenumber" pattern="[0-9]{11}" placeholder="DDD+numero">
+         <br>
+         <label for="userimage">upload de foto</label>
+         <input type="file" accept="img/*" name="userimage"  >
+         <br>
+         
+        </fieldset>
+         <button type="submit">Enviar</button>
+        </form>
+        
+    </section>
 </body>
 </html>
